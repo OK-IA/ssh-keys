@@ -1,0 +1,7 @@
+# === OK IA - Chaves SSH da Equipe ===
+# Gerenciado em: github.com/OK-IA/ssh-keys
+# Nao edite diretamente nos servidores.
+# Para alteracoes, edite este arquivo e faca commit.
+
+# Rafael Pereira
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFeoc+WALVSdcizOBZPcio2NYTuNvdwTY/19ztXLCIfa rafaelpereira@rafael.local
